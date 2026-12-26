@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments created by the start and build scripts
+.venv/
+.build/
+
+# PyInstaller output
+build/
+dist/
+*.spec
+
+# Release downloads (publish these separately, with checksums)
+*.zip
+*.tar.gz
+
+# Per-user settings and generated files (written next to the scripts when run from source)
+ticker-settings.json
+ticker.txt
+ticker.log
+round-timer-settings.json
+chime-*.wav
+
+# macOS / Windows / Linux
+.DS_Store
+Thumbs.db
+desktop.ini
+*~
+
+# Editors
+.vscode/
+.idea/
+*.swp
